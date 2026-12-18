@@ -1,6 +1,22 @@
 # galaxus-mcp
 
-An MCP server for product search and discovery on [Galaxus](https://www.galaxus.ch) and
+> [!WARNING]
+> **This project is no longer maintained.** Galaxus now runs its own official MCP server at
+> [mcp.galaxus.ch](https://mcp.galaxus.ch/). Use that instead: Galaxus maintains it, there is
+> nothing to install, and it does not break when the shop ships a new frontend.
+>
+> - **In Claude:** Settings → Connectors, search for "Galaxus" and add it.
+> - **In another MCP client:** add `https://mcp.galaxus.ch/` as a remote MCP server.
+> - **Background:** [Galaxus introduces MCP interface for AI assistants](https://www.galaxus.ch/en/page/galaxus-introduces-mcp-interface-for-ai-assistants-44216)
+>   (11 November 2026). The official server covers the Swiss Galaxus range.
+>
+> The code stays here for reference only. Its query hashes have been out of date since August 2026
+> ([#2](https://github.com/sven-borden/galaxus-mcp/issues/2)), so the tools fail as shipped, and
+> they will not be refreshed in this repository.
+
+## What this was
+
+An unofficial MCP server for product search and discovery on [Galaxus](https://www.galaxus.ch) and
 [Digitec](https://www.digitec.ch). Read-only: search, browse, compare, look up prices and specs.
 Nothing that requires a login (no cart, no orders, no account data).
 
